@@ -1,0 +1,257 @@
+<html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribute to Bhagat Singh</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #222;
+            background: linear-gradient(135deg, #f8f1e7, #ffd9c0);
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(20, 20, 20, 0.95);
+            padding: 15px 0;
+            z-index: 1000;
+            border-bottom: 3px solid #ff9933;
+        }
+
+        .nav-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #fff;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #ff9933;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding-top: 100px;
+            padding-bottom: 40px;
+        }
+
+        .hero {
+            text-align: center;
+            background: #fff;
+            border: 4px solid #ff9933;
+            border-radius: 18px;
+            padding: 40px 25px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+            margin-bottom: 30px;
+        }
+
+        .hero img {
+            width: 220px;
+            height: 270px;
+            object-fit: cover;
+            border-radius: 15px;
+            border: 5px solid #333;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: #b30000;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            border-left: 6px solid #b30000;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+        }
+
+        .card h2 {
+            color: #b30000;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #ff9933;
+            padding-bottom: 8px;
+        }
+
+        .card p, .card li {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .card ul {
+            padding-left: 18px;
+        }
+
+        .timeline {
+            background: #fff;
+            border: 3px solid #333;
+        }
+
+        .timeline ol {
+            padding-left: 20px;
+        }
+
+        .timeline li {
+            margin-bottom: 12px;
+        }
+
+        .quote {
+            background: linear-gradient(135deg, #b30000, #ff9933);
+            color: white;
+            text-align: center;
+            padding: 35px 25px;
+            border-radius: 18px;
+            font-size: 1.2rem;
+            font-style: italic;
+            border: 3px solid #fff;
+        }
+
+        .quote span {
+            display: block;
+            margin-top: 15px;
+            font-style: normal;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            background: #111;
+            color: #fff;
+            padding: 18px;
+            margin-top: 30px;
+            border-top: 3px solid #ff9933;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .container {
+                padding-top: 90px;
+            }
+
+            .hero img {
+                width: 180px;
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Shaheed Bhagat Singh</a>
+            <ul class="nav-links">
+                ><a href="#home">Home</a></li>
+                ><a href="#life">Life</a></li>
+                ><a href="#legacy">Legacy</a></li>
+                ><a href="#quote">Quote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="hero" id="home">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/54/Bhagat_Singh_1929.jpg" alt="Bhagat Singh">
+            <h1>Bhagat Singh</h1>
+            <p>Indian revolutionary, freedom fighter, and symbol of courage and sacrifice.</p>
+        </section>
+
+        <div class="grid">
+            <section class="card" id="life">
+                <h2>Early Life</h2>
+                <p>Bhagat Singh was born on 27 September 1907 in Punjab. He was deeply influenced by the struggle against British rule from a young age [web:2][web:3].</p>
+                <p>He became active in revolutionary politics and dedicated his life to India’s freedom [web:1][web:4].</p>
+            </section>
+
+            <section class="card">
+                <h2>Revolutionary Work</h2>
+                <p>He participated in the Lahore Conspiracy Case and the Central Legislative Assembly bombing, which made him a powerful symbol of resistance [web:2][web:4].</p>
+                <p>His actions and sacrifice inspired countless Indians to join the freedom struggle [web:3][web:6].</p>
+            </section>
+
+            <section class="card timeline">
+                <h2>Life Timeline</h2>
+                <ol>
+                    >1907: Born on 27 September in Punjab [web:2][web:3].</li>
+                    >1928: Became involved in revolutionary actions [web:2][web:4].</li>
+                    >1931: Executed on 23 March in Lahore Jail [web:2][web:6].</li>
+                    >Today: Remembered as a martyr and national hero [web:1][web:9].</li>
+                </ol>
+            </section>
+
+            <section class="card" id="legacy">
+                <h2>Legacy</h2>
+                <p>Bhagat Singh is remembered as one of the most influential revolutionaries of the Indian independence movement [web:1][web:3].</p>
+                <p>His bravery, ideas, and sacrifice continue to inspire youth across India [web:4][web:9].</p>
+            </section>
+        </div>
+
+        <section class="quote" id="quote">
+            “They may kill me, but they cannot kill my ideas.”
+            <span>- Bhagat Singh [web:7]</span>
+        </section>
+    </div>
+
+    <footer>
+        Tribute Page for Shaheed Bhagat Singh
+    </footer>
+</body>
+</html>
